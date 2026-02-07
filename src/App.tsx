@@ -18,7 +18,7 @@ export default function Page() {
       "What if I asked really nicely?",
       "Pretty please",
       "With a chocolate cheesecake?",
-      "What about a naga food?",
+      "What about Kolkata Biryani?",
       "PLEASE POOKIE",
       "But :*(",
       "I am going to die",
